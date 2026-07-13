@@ -14,7 +14,6 @@
 <body>
     <!--头部制作-->
     <div class="home-header">  
-        <h1>罗亚问诊 </h1>
         <div class="serach">
             <svg t="1783874743639" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5954" width="16" height="16"><path d="M716.704325 213.686904c-138.890288-138.935288-364.128133-138.935288-503.06442 0-138.936288 138.934288-138.935288 364.172133 0 503.063421 138.915288 138.926288 364.144133 138.926288 503.06442 0.015v-0.015c138.924288-138.905288 138.924288-364.134133 0.015-503.048421 0-0.005-0.015-0.005-0.015-0.015zM136.230302 794.158928c-181.641069-181.691068-181.641069-476.228558 0-657.926626 181.683069-181.643069 476.205559-181.643069 657.928626 0 181.650069 181.697068 181.650069 476.233558 0 657.926626-181.723068 181.642069-476.240558 181.642069-657.926626 0h-0.002z m869.122544 211.239917c-24.835873 24.801873-65.069666 24.801873-89.88654 0l-89.840539-89.885539c-24.806873-24.821873-24.806873-65.039667 0-89.846539 24.800873-24.799873 65.017667-24.799873 89.840539 0l89.88654 89.846539c24.862873 24.862873 24.862873 65.070666 0 89.885539z" fill="#31B6A2" p-id="5955"></path></svg>搜一搜:疾病/症状/医生/健康知识
         </div>
@@ -70,5 +69,57 @@
             </li>
         </ul>
     </div>
+    <!-- banner -->
+     <div class="home-banner">
+        <img src="images/home/banner.png" alt="">
+     </div>
+    <!-- tabs切换模块 -->
+     <div class="home-tabs">
+        <div class="tabs-card">
+            <ul>
+                <li class="active">
+                    关注
+                </li>
+                <li>推荐</li>
+                <li>护肤</li>
+                <li>减脂</li>
+                <li>饮食</li>
+                <div class="line"></div>
+            </ul>
+            
+
+        </div>
+        <div class="tabs-content">
+            <!-- 一个模块 -->
+            <div class="con-item">
+                <div class="con-head">
+                    <div class="avatar">
+
+                    </div>
+                    <div class="info">
+
+                    </div>
+                    <button>+ 关注</button>
+                </div>
+                <div class="con-body">
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <script>
+        const tab = document.querySelector('.tabs-card ul');
+        const line = document.querySelector('.line');
+        tab.addEventListener('click', (e) => {
+            if (e.target.tagName === 'LI') {
+                // 切换active类名
+                tab.querySelector('.active').classList.remove('active');
+                e.target.classList.add('active');
+                line.style.transform = `translateX(${e.target.offsetLeft}px)`;
+            }
+        })
+    </script>
 </body>
 </html>                         

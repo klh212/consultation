@@ -6,9 +6,13 @@
     --text-pink: #6e3963;
 }
 
+body{
+    height: 2000px;
+}
+
 .home-header {
     position: relative;
-    height: 34.6667vw;
+    height: calc(160 / 375 * 100vw);
 }
 
 .home-header::before{
@@ -17,46 +21,38 @@
     top: 0;
     left: 0;
     width: 100%;
-    height: 29.3333vw;
+    height: calc(130 / 375 * 100vw);
     background: linear-gradient(180deg, var(--text-pink) 0%, var(--text-2) 100%);
-    border-bottom-left-radius: 150px 20px;
-    border-bottom-right-radius: 150px 20px;
+    border-bottom-left-radius: 20vw calc(20 / 375 * 100vw);
+    border-bottom-right-radius: 20vw calc(20 / 375 * 100vw);
 }
 
-.home-header h1{
-    padding: 8vw 0 0 5.3333vw;
-    position: relative;
-    font-size: 6.4vw;
-    color: var(--text-3);
-    font-weight: 400;
-
-}
 
 .home-header .serach{
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
     bottom: 0;
-    width: calc(100% - 8vw);
-    font-size: 3.7333vw;
-    line-height: 10.6667vw;
-    height: 10.6667vw;
-    border-radius: 22px;
+    width: calc(100% - calc(60 / 375 * 100vw));
+    font-size: calc(15 / 375 * 100vw);
+    line-height: calc(60 / 375 * 100vw);
+    height: calc(60 / 375 * 100vw);
+    border-radius: calc(110 / 375 * 100vw);
     color: var(--text-3);
     background: var(--text-4);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    padding-left: 5.3333vw;
+    box-shadow: 0 0 calc(50 / 375 * 100vw) rgba(0, 0, 0, 0.1);
+    padding-left: calc(40 / 375 * 100vw);
 }
 
 .home-header .serach svg{
     vertical-align: middle;
-    margin-right: 2.667vw;
+    margin-right: calc(20 / 375 * 100vw);
 }
 
 /* 导航栏 */
 /* 一级 */
 .home-nav{ 
-    padding: 3.067vw 2vw;
+    padding: calc(23 / 375 * 100vw) calc(15 / 375 * 100vw);
 }
 
 .home-nav .row{
@@ -75,32 +71,125 @@
 }
 
 .home-nav .row li img{
-    width: 6.133vw; 
-    height: 6.133vw;
+    width: calc(46 / 375 * 100vw); 
+    height: calc(46 / 375 * 100vw);
 }
 
 .home-nav .row li h2{
-    font-size: 1.867vw;
+    font-size: calc(14 / 375 * 100vw);
     font-weight: 400;
     color: var(--text-1); 
-    margin-bottom: 0.533vw;
+    margin-bottom: calc(4 / 375 * 100vw);
 }
 
- .home-nav .row li p{ 
-    font-size: 1.467vw;
+.home-nav .row li p{ 
+    font-size: calc(11 / 375 * 100vw);
     color: var(--text-3);
 }
 /* 二级 */
 .home-nav .col-4{
-    margin-top:2.667vw;
+    margin-top: calc(20 / 375 * 100vw);
 }
 
 .home-nav .col-4 img{
-    width: 4.133vw;
-    height: 4.133vw; 
+    width: calc(31 / 375 * 100vw);
+    height: calc(31 / 375 * 100vw); 
 }
 
 .home-nav .col-4 p{
-    font-size: 1.733vw;
+    font-size: calc(13 / 375 * 100vw);
     color: var(--text-2);
 }
+
+/* banner */
+.home-banner{
+    height: calc(120 / 375 * 100vw);
+    padding: calc(10 / 375 * 100vw) calc(15 / 375 * 100vw);
+}
+
+.home-banner img{
+    width: 100%;
+    height: 100%;
+}
+
+/* tabs切换模块 */
+.home-tabs{
+    padding: 0 calc(15 / 375 * 100vw);
+}
+
+.home-tabs ul{
+    display: flex;
+    position: relative;
+}
+
+.home-tabs ul li{
+    padding: 0 calc(13 / 375 * 100vw);
+    color: var(--text-3);
+    font-size: calc(14 / 375 * 100vw);
+}
+
+.home-tabs .line{
+    position: absolute;
+    top: calc(35 / 375 * 100vw);
+    left: calc(6.5 / 375 * 100vw);
+    width: calc(44 / 375 * 100vw);
+    height: calc(4 / 375 * 100vw);
+    background-color: var(--text-pink);
+    transition: all 0.3s ease-in-out;
+}
+
+
+.home-tabs .tabs-card{
+    height: calc(44 / 375 * 100vw);
+    line-height: calc(44 / 375 * 100vw);
+}
+
+.tabs-card ul .active{
+    color: var(--text-pink);
+    font-weight: 600;
+}
+
+/* tabs内容模块 */
+.tabs-content{
+    padding: 0 calc(15 / 375 * 100vw);
+}
+
+.con-item{
+    padding: calc(20 / 375 * 100vw) 0 calc(15 / 375 * 100vw);
+    border-bottom: 1px solid var(--text-4);
+}
+.con-item .con-head{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.con-head{
+    height: calc(40 / 375 * 100vw);
+}
+
+.con-head .avatar{
+    width: calc(40 / 375 * 100vw);
+    height: calc(40 / 375 * 100vw);
+    background-color: var(--text-4);
+    border-radius: 50%;
+    
+}
+
+.con-head .avatar img{
+    width: 100%;
+    height: 100%; 
+}
+
+.con-head button{
+    width: calc(66 / 375 * 100vw);
+    height: calc(27 / 375 * 100vw);
+    color: var(--text-pink);
+    border: 1px solid var(--text-pink);
+    text-align: center;
+    line-height: calc(27 / 375 * 100vw);
+    border-radius: calc(13.5 / 375 * 100vw);
+    font-size: calc(11 / 375 * 100vw);
+    background: transparent;
+}
+
