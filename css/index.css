@@ -7,7 +7,7 @@
 }
 
 body{
-    height: 2000px;
+    margin-bottom: calc(88 / 375 * 100vw);
 }
 
 .home-header {
@@ -251,5 +251,41 @@ body{
     font-size: calc(12 / 375 * 100vw);
     color: var(--text-2);
 }
+
+/* 页面底部选项卡 */
+.footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: calc(85 / 375 * 100vw);
+    background-color: var(--text-4);
+}
+
+.footer ul{
+    height: calc(51 / 375 * 100vw);
+    display: flex;
+}
+
+.footer ul li{
+    display: flex;
+    flex-direction: column;
+    flex: 1;    
+    text-align: center;
+    align-items: center;
+    padding-top: calc(10 / 375 * 100vw);
+}
+
+.footer ul li img{
+    width: calc(17 / 375 * 100vw); 
+    height: calc(18 / 375 * 100vw);
+}
+
+.footer ul li p{
+    font-size: calc(10 / 375 * 100vw);
+    color: var(--text-3);
+}
+
+
 
 
