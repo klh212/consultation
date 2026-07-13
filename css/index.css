@@ -1,0 +1,54 @@
+:root {
+    --text-1: #100a22;
+    --text-2: #695980;
+    --text-3: #a1adb3;
+    --text-4: #d9f4eb;
+    --text-pink: #6e3963;
+}
+
+.home-header {
+    position: relative;
+    height: 34.6667vw;
+}
+
+.home-header::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 29.3333vw;
+    background: linear-gradient(180deg, var(--text-pink) 0%, var(--text-2) 100%);
+    border-bottom-left-radius: 150px 20px;
+    border-bottom-right-radius: 150px 20px;
+}
+
+.home-header h1{
+    padding: 8vw 0 0 5.3333vw;
+    position: relative;
+    font-size: 6.4vw;
+    color: var(--text-3);
+    font-weight: 400;
+
+}
+
+.home-header .serach{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: calc(100% - 8vw);
+    font-size: 3.7333vw;
+    line-height: 10.6667vw;
+    height: 10.6667vw;
+    border-radius: 22px;
+    color: var(--text-3);
+    background: var(--text-4);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 5.3333vw;
+}
+
+.home-header .serach svg{
+    vertical-align: middle;
+    margin-right: 2.6667vw;
+}
