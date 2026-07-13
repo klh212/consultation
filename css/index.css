@@ -50,5 +50,57 @@
 
 .home-header .serach svg{
     vertical-align: middle;
-    margin-right: 2.6667vw;
+    margin-right: 2.667vw;
+}
+
+/* 导航栏 */
+/* 一级 */
+.home-nav{ 
+    padding: 3.067vw 2vw;
+}
+
+.home-nav .row{
+    display: flex; 
+}
+
+.home-nav .row li{
+    flex: 1; 
+    text-align: center;
+}
+
+.home-nav .row li a{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.home-nav .row li img{
+    width: 6.133vw; 
+    height: 6.133vw;
+}
+
+.home-nav .row li h2{
+    font-size: 1.867vw;
+    font-weight: 400;
+    color: var(--text-1); 
+    margin-bottom: 0.533vw;
+}
+
+ .home-nav .row li p{ 
+    font-size: 1.467vw;
+    color: var(--text-3);
+}
+/* 二级 */
+.home-nav .col-4{
+    margin-top:2.667vw;
+}
+
+.home-nav .col-4 img{
+    width: 4.133vw;
+    height: 4.133vw; 
+}
+
+.home-nav .col-4 p{
+    font-size: 1.733vw;
+    color: var(--text-2);
 }
