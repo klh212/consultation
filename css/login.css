@@ -7,14 +7,22 @@
     --padding15: .4rem;
 }
 
+body {
+    padding-top: calc(10 / 37.5 * 1rem);
+    height: 99999px;
+}
+
 .nav-bar { 
+    position: sticky;
+    top: 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: calc(44 / 37.5 * 1rem);
-    margin-top: calc(44 / 37.5 * 1rem);
     text-align: center;
     line-height: calc(44 / 37.5 * 1rem);
+    background-color: #fff;
+    z-index: 999;
 }
 
 .nav-bar .back { 
@@ -119,4 +127,48 @@
     color: var(--text-pink);
     font-size: calc(15 / 37.5 * 1rem);
     text-decoration: none;
+}
+
+/* 第三方登录 */
+.third-login{
+    padding-top: calc(15 / 37.5 * 1rem);
+    margin: 5.3333rem auto 1.8667rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.third-login p{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+    height: .48rem;
+    color: var(--text-3);
+    font-size: calc(14 / 37.5 * 1rem);
+}
+
+.third-login p span{
+    width: 2.4rem;
+    text-align: center;
+}
+
+.third-login p::before,
+.third-login p::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--text-2);
+}
+
+.third-login a{
+    display: inline-block;
+    margin-top: var(--padding15);
+}
+
+
+.third-login a img{
+    width: calc(30  / 37.5 * 1rem);
+    height: calc(30 / 37.5 * 1rem);
 }
