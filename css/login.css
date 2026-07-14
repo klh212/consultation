@@ -32,8 +32,91 @@
 .nav-bar .register { 
     padding-right: var(--padding15);
     font-size: calc(17 / 37.5 * 1rem);
-    color: var(--text-4);
+    color: var(--text-pink);
 }
 
+.login-header { 
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: .6667rem var(--padding15) 1.2rem;
+}
 
+.login-header h1 {
+    color: var(--text-1);
+    font-size: calc(20 / 37.5 * 1rem); 
+    font-weight: 500;
+}
 
+.login-header a {
+    color: var(--text-3);
+    font-size: calc(15 / 37.5 * 1rem); 
+}
+
+.login-header a i { 
+    font-size: calc(15 / 37.5 * 1rem);
+}
+/* 登录表单 */
+.login-form { 
+    padding:  0 var(--padding15);
+
+}
+
+.login-form .row{
+    position: relative;
+    padding: var(--padding15) 0;
+    font-size: calc(14 / 37.5 * 1rem);
+    border-bottom: 1px solid var(--text-2);
+}
+
+.login-form .row input::placeholder{ 
+    color: var(--text-3);
+}
+
+.login-form .row img{
+    position: absolute;
+    top: .48rem;
+    right: var(--padding15);
+    width: var(--padding15);
+    height: var(--padding15);
+
+}
+
+.login-form .agree{
+    border-bottom: none;
+    font-size: calc(13 / 37.5 * 1rem);
+    color: var(--text-pink);
+}
+
+.login-form .agree i{
+    color: var(--text-1);
+    font-size: var(--padding15);
+}
+
+.login-form .agree a{
+    color: var(--text-pink);
+    text-decoration: underline;
+}
+
+.login-btn{
+    display: block;
+    width: 100%;
+    height: calc(44 / 37.5 * 1rem);
+    border-radius: calc(22 / 37.5 * 1rem);
+    background-color: var(--text-3);
+    color: var(--text-4);
+    font-size: calc(17 / 37.5 * 1rem);
+    font-weight: 500;
+}
+
+.forget{
+    padding-top: var(--padding15);
+    text-align: center;
+    /* margin: 0 auto; */
+}
+
+.forget a{
+    color: var(--text-pink);
+    font-size: calc(15 / 37.5 * 1rem);
+    text-decoration: none;
+}
