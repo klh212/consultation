@@ -1,0 +1,39 @@
+:root {
+    --text-1: #100a22;
+    --text-2: #695980;
+    --text-3: #a1adb3;
+    --text-4: #d9f4eb;
+    --text-pink: #6e3963;
+    --padding15: .4rem;
+}
+
+.nav-bar { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: calc(44 / 37.5 * 1rem);
+    margin-top: calc(44 / 37.5 * 1rem);
+    text-align: center;
+    line-height: calc(44 / 37.5 * 1rem);
+}
+
+.nav-bar .back { 
+    width: calc(44 / 37.5 * 1rem);
+    height: calc(44 / 37.5 * 1rem);
+    ;
+    color: var(--text-1);
+}
+
+.nav-bar .back i{
+    font-size: calc(24 / 37.5 * 1rem);
+    vertical-align: middle;
+} 
+
+.nav-bar .register { 
+    padding-right: var(--padding15);
+    font-size: calc(17 / 37.5 * 1rem);
+    color: var(--text-4);
+}
+
+
+

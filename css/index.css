@@ -173,8 +173,10 @@ body{
 .con-head .avatar{
     width: calc(40 / 375 * 100vmin);
     height: calc(40 / 375 * 100vmin);
-    background-color: var(--text-4);
+    background-image: url('../images/avatar.png');
     border-radius: 50%;
+    background-position: center;
+    background-size: 150%;
 }
 
 .con-head .avatar img{
@@ -231,7 +233,6 @@ body{
 .imgs figure{
     width: calc(106 / 375 * 100vmin);
     height: calc(106 / 375 * 100vmin);
-    background-color: var(--text-4);
     margin: 0;
 }
 
@@ -254,7 +255,7 @@ body{
     left: 0;
     width: 100%;
     height: calc(85 / 375 * 100vmin);
-    background-color: var(--text-4);
+    background-color: #fff;
 }
 
 .footer ul{
